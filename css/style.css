@@ -27,3 +27,19 @@ tbody tr:nth-child(even) {
 tbody tr:hover {
   background-color: #e9e9e9;
 }
+
+.pic {
+  max-width: 200px;
+  width: auto;
+  position: absolute;
+  animation: moveAround 10s linear infinite alternate;
+
+}
+
+@keyframes moveAround {
+  0%   { top: 0; left: 0; }
+  25%  { top: 0; left: calc(100% - 200px); }
+  50%  { top: calc(100% - 200px); left: calc(100% - 200px); }
+  75%  { top: calc(100% - 200px); left: 0; }
+  100% { top: 0; left: 0; }
+}
